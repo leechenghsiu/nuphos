@@ -1,0 +1,38 @@
+[
+  {
+    "theme": "light",
+    "search": {
+      "focused": true,
+      "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgb(105, 100, 93) 0px 0px 0px 2px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    }
+  },
+  {
+    "theme": "dark",
+    "search": {
+      "focused": true,
+      "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px inset, rgb(160, 156, 149) 0px 0px 0px 2px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+    }
+  },
+  {
+    "theme": "light",
+    "controls": {
+      "defaultStroke": "1.8px",
+      "explicitStroke": "2.6px",
+      "merged": "rgb(117, 65, 177)",
+      "linear": "rgb(92, 88, 82)",
+      "unread": "rgb(28, 26, 23)",
+      "attention": "rgb(184, 58, 10)"
+    }
+  },
+  {
+    "theme": "dark",
+    "controls": {
+      "defaultStroke": "1.8px",
+      "explicitStroke": "2.6px",
+      "merged": "rgb(196, 162, 255)",
+      "linear": "rgb(184, 180, 173)",
+      "unread": "rgb(242, 240, 236)",
+      "attention": "rgb(244, 122, 63)"
+    }
+  }
+]
